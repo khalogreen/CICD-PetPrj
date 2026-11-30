@@ -36,6 +36,9 @@ jobs:
           - name: Restore
             run: dotnet restore
 
+          - name: Lint (code style)
+            run: dotnet format style --verify-no-changes --severity warn --diagnostics IDE1006 --no-restore
+
           - name: Build
             run: dotnet build --no-restore
 

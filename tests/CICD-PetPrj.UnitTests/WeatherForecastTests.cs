@@ -1,10 +1,9 @@
-﻿using System;
+﻿using CICD_PetPrj;
+using System;
 using System.Collections.Generic;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
-using CICD_PetPrj;
-using System.Linq;
 
 namespace CICD_PetPrj.UnitTests
 {
@@ -18,6 +17,11 @@ namespace CICD_PetPrj.UnitTests
         {
             WeatherForecast weatherForecast = new WeatherForecast() { TemperatureC = input};
             Assert.Equal(weatherForecast.TemperatureF, expectedOutput);
+        }
+        [Fact]
+        public void DummyTest()
+        {
+            int count = 5;
         }
     }
 }

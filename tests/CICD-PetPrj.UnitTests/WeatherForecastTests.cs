@@ -20,9 +20,9 @@ namespace CICD_PetPrj.UnitTests
             Assert.Equal(weatherForecast.TemperatureF, expectedOutput);
         }
         [Fact]
-        public void dETE()
+        public void DummyTest()
         {
-            int Count = 5;
+            int count = 5;
         }
     }
 }
